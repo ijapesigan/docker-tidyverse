@@ -5,7 +5,7 @@ scripts/github.txt, or .setup/scripts/project.R instead. -->
 
 # ijapesigan/tidyverse
 
-Updated 2026-12-12 18:09:05 UTC.
+Updated 2026-12-24 08:38:08 UTC.
 
 <!-- badges: start -->
 [![Make Project](https://github.com/ijapesigan/docker-tidyverse/actions/workflows/make.yml/badge.svg)](https://github.com/ijapesigan/docker-tidyverse/actions/workflows/make.yml)
